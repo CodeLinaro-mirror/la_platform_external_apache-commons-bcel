@@ -5,9 +5,11 @@ third_party {
     type: HOMEPAGE
     value: "https://commons.apache.org/proper/commons-bcel/"
   }
-  url {
-    type: GIT
+  identifier {
+    type: "Git"
     value: "https://github.com/apache/commons-bcel.git"
+    version: "9cd000cc265bfd0997e0277363dbe28ed8a28714"
+    closest_version: "BCEL_6_2"
   }
   version: "BCEL_6_2"
   license_type: NOTICE

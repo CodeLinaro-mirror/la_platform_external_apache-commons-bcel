@@ -8,17 +8,15 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/apache/commons-bcel.git"
-    version: "9cd000cc265bfd0997e0277363dbe28ed8a28714"
-    closest_version: "BCEL_6_2"
+    version: "3ba11f51e948be042a593ffe919727be68e67de7"
   }
-  version: "BCEL_6_2"
   license_type: NOTICE
   security {
-    tag: "NVD-CPE2.3:cpe:/a:apache:commons_bcel:6.2"
+    tag: "NVD-CPE2.3:cpe:/a:apache:commons_bcel:6.3"
   }
   last_upgrade_date {
-    year: 2018
-    month: 7
-    day: 10
+    year: 2024
+    month: 6
+    day: 4
   }
 }
